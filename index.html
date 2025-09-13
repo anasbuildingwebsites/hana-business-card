@@ -1,0 +1,306 @@
+<html>
+    <head>
+        <title>Business Card Website</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <style>
+            body {
+                font-family: "Monaco", monospace;
+                margin: 0;
+                padding: 0;
+            }
+
+            header{
+                padding: 10px 15px;
+                background-color: blue;
+            }
+
+            header div{
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+
+            header img{
+                width: 60px;
+                max-width: 10vw;
+                min-width: 40px;
+            }
+
+            nav {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 5px;
+            }
+
+            nav a, .title a{
+                text-decoration: none;
+                color: black;
+                background-color: orange;
+                font-size: clamp(14px, 2.5vw, 18px);
+                margin: 0px 5px;
+                padding: 10px 15px;
+                text-align: center;
+                border-radius: 15px;
+                white-space: nowrap;
+            }
+
+            .banner{
+                display: flex;
+                justify-content: space-around;
+                align-items: center;
+                background-color: yellow;
+                padding: 15px 0px;
+                flex-wrap: wrap;
+                gap: 20px;
+            }
+
+            .banner img{
+                width: 250px;
+                max-width: 40vw;
+                min-width: 200px;
+                height: auto;
+            }
+
+            .title h1 {
+                text-align: center;
+                text-transform: uppercase;
+                font-size: clamp(1.5rem, 4vw, 2.5rem);
+            }
+
+            .title p{
+                text-align: center;
+                font-size: clamp(0.9rem, 2.5vw, 1.1rem);
+            }
+
+            .about{
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                padding: 10px 20px;
+                background-color: burlywood;
+            }
+
+            .company{
+                font-size: clamp(16px, 3vw, 20px);
+                text-align: center;
+                max-width: 800px;
+            }
+
+            .service{
+                background-color: brown;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                padding: 10px 0px;
+            }
+
+            .about h1, .service h1{
+                text-align: center;
+                font-size: clamp(1.5rem, 4vw, 2rem);
+            }
+
+            .products, .people{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                flex-wrap: wrap;
+                gap: 20px;
+                padding: 20px;
+            }
+
+            .person{
+                background-color: white;
+                margin: 0px 10px;
+                padding: 10px 20px;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                text-align: center;
+                flex: 1 1 200px;
+                min-width: 180px;
+                max-width: 300px;
+                border-radius: 10px;
+            }
+
+            .name{
+                font-size: clamp(18px, 3.5vw, 25px);
+                font-weight: bold;
+                text-decoration: underline;
+            }
+
+            .position{
+                font-size: clamp(16px, 3vw, 20px);
+            }
+
+            .picture{
+                width: 150px;
+                max-width: 20vw;
+                min-width: 100px;
+                height: auto;
+                border-radius: 50%;
+            }
+
+            .product{
+                background-color: khaki;
+                margin: 0px 10px;
+                padding: 10px 20px;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                text-align: center;
+                border-radius: 25px;
+                flex: 1 1 250px;
+                min-width: 200px;
+                max-width: 350px;
+            }
+
+            .card{
+                font-size: clamp(16px, 3vw, 20px);
+                font-weight: bold;
+            }
+
+            .card:before{
+                content:"♠️";
+                padding-right: 5px;
+            }
+
+            .description{
+                font-size: clamp(14px, 2.5vw, 18px);
+            }
+
+            .price {
+                font-size: clamp(14px, 2.5vw, 18px);
+                font-weight: bold;
+                color: #2c5530;
+            }
+
+            footer{
+                display: flex;
+                justify-content: center;
+                background-color: mediumseagreen;
+                padding: 20px;
+                font-size: clamp(14px, 2.5vw, 16px);
+            }
+
+            /* Media queries for extra responsiveness */
+            @media (max-width: 768px) {
+                header {
+                    padding: 10px;
+                }
+                
+                header div {
+                    flex-direction: column;
+                    gap: 10px;
+                }
+                
+                .banner {
+                    flex-direction: column;
+                    text-align: center;
+                }
+                
+                .people, .products {
+                    flex-direction: column;
+                    align-items: center;
+                }
+                
+                .person, .product {
+                    width: 90%;
+                    max-width: none;
+                }
+                
+                nav {
+                    justify-content: center;
+                }
+            }
+
+            @media (max-width: 480px) {
+                body {
+                    font-size: 14px;
+                }
+                
+                .banner img {
+                    width: 80%;
+                    max-width: 200px;
+                }
+                
+                .picture {
+                    width: 100px;
+                }
+                
+                nav a {
+                    padding: 8px 12px;
+                    margin: 2px;
+                }
+            }
+
+        </style>
+    </head>
+    <body>
+        <header>
+            <div>
+                <img src="https://cdn-icons-png.freepik.com/512/18718/18718088.png?uid=R212761356&ga=GA1.1.1588065442.1756544721"/>
+                <nav>
+                    <a href="">Home</a>
+                    <a href="">Products</a>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <div class="banner">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdNGbd0lqp4aQbbPwGZCTtcOe3mqeudSgPIg&s"/>
+                <div class="title">
+                    <h1>Baking and Caking</h1>
+                    <p>Exclusive and delicious desserts and meals.</p>
+                </div>
+            </div>
+            <div class="about">
+                <h1>About Our Teams</h1>
+                <p class="company">Meet our team Chefs, designers and world-class bakers.</p>
+                <section class="people">
+                    <article class="person">
+                        <img class="picture" src="https://this-person-does-not-exist.com/img/avatar-genab87119112d9678059483d74e9048431.jpg"/>
+                        <p class="name">Nur Rania Flora</p>
+                        <p class="position">Designer</p>
+                    </article>
+                     <article class="person">
+                        <img class="picture" src="https://this-person-does-not-exist.com/img/avatar-gendd18f7248e542b959c96233b49bf9ee8.jpg"/>
+                        <p class="name">Lily</p>
+                        <p class="position">Baker</p>
+                    </article> 
+                    <article class="person">
+                        <img class="picture" src="https://this-person-does-not-exist.com/img/avatar-gen5286f0751632aa2cae58627e6686270f.jpg"/>
+                        <p class="name">Leonardo</p>
+                        <p class="position">Chef</p>
+                    </article>
+                </section>
+            </div>
+            <div class="service">
+                <h1>Our Service</h1>
+                <section class="products">
+                    <article class="product">
+                        <p class="card">Wedding Cake Designs</p>
+                        <p class="description">Beautiful cake designs where you can choose the themes and color scheme.</p>
+                        <p class="price">About RM20</p>
+                    </article>
+                    <article class="product">
+                        <p class="card">Desserts</p>
+                        <p class="description">Delicious desserts made with sour dough and white bread.</p>
+                        <p class="price">from RM7</p>
+                    </article>
+                     <article class="product">
+                        <p class="card">Meals</p>
+                        <p class="description">Delicious foods other than desserts and bakery.</p>
+                        <p class="price">From RM8</p>
+                    </article>
+                </section>
+            </div>
+        </main>
+        <footer>
+            <p>Baking And Caking 2025</p>
+        </footer>
+    </body>
+</html>
